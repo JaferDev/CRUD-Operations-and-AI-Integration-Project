@@ -1,0 +1,501 @@
+id,dataset_name,category,file_size_mb,source,last_update
+1,"Bank Loan Defaults (Global, 2020-2024)",Finance,4081.29,Government Open Data,2018-04-27
+2,"Standardized Test Results (US, 2019-2024)",Education,2208.21,Internal Analytics Team,2022-10-03
+3,"Carbon Emissions Data (Middle East, 2016-2025)",Environment,5697.13,Kaggle,2023-12-24
+4,"Inventory Stock Levels (Asia, 2017-2023)",Retail,7124.48,Internal Analytics Team,2022-12-14
+5,"Global Stock Prices (Asia, 2021-2024)",Finance,4566.84,Public API,2018-09-10
+6,"Vehicle Registration Records (Asia, 2018-2023)",Transportation,7131.53,Public API,2024-01-27
+7,"Standardized Test Results (Asia, 2018-2024)",Education,949.69,Public API,2024-07-28
+8,"Daily Sales Transactions (Middle East, 2016-2025)",Retail,4021.9,Public API,2020-04-03
+9,"Hospital Patient Admissions (US, 2020-2025)",Healthcare,896.74,Internal Analytics Team,2023-08-16
+10,"Mobile App Usage Analytics (EU, 2020-2023)",Technology,6351.45,Kaggle,2018-09-20
+11,"Clinical Trial Outcomes (US, 2020-2025)",Healthcare,4894.59,Internal Analytics Team,2018-08-23
+12,"Cryptocurrency Transactions (EU, 2019-2023)",Finance,4132.15,Public API,2022-04-09
+13,"School Performance Index (EU, 2016-2025)",Education,737.75,Research Institute,2024-12-29
+14,"Medical Insurance Claims (Global, 2021-2025)",Healthcare,212.95,Internal Analytics Team,2020-05-26
+15,"Consumer Credit Scores (Middle East, 2015-2024)",Finance,3022.82,Public API,2018-04-30
+16,"Road Accident Reports (Asia, 2015-2025)",Transportation,5011.31,Internal Analytics Team,2023-09-27
+17,"Internet Traffic Statistics (Asia, 2022-2023)",Technology,3582.15,Kaggle,2023-03-01
+18,"Water Pollution Levels (US, 2022-2023)",Environment,2412.37,Government Open Data,2020-11-19
+19,"Product Pricing Trends (US, 2017-2023)",Retail,2585.66,Research Institute,2019-02-27
+20,"Cloud Server Performance Logs (Middle East, 2019-2025)",Technology,5103.45,Kaggle,2022-08-12
+21,"Mobile App Usage Analytics (US, 2018-2024)",Technology,6894.83,Internal Analytics Team,2022-10-21
+22,"Standardized Test Results (EU, 2016-2025)",Education,3383.8,Internal Analytics Team,2023-05-29
+23,"Climate Temperature Records (EU, 2017-2024)",Environment,688.36,Public API,2018-08-16
+24,"Cryptocurrency Transactions (Middle East, 2020-2023)",Finance,7189.31,Internal Analytics Team,2021-04-12
+25,"Carbon Emissions Data (EU, 2020-2024)",Environment,4743.02,Kaggle,2018-11-01
+26,"Product Pricing Trends (Middle East, 2022-2024)",Retail,7841.47,Kaggle,2023-01-26
+27,"Global Stock Prices (US, 2021-2024)",Finance,6093.2,Government Open Data,2022-09-16
+28,"Bank Loan Defaults (Middle East, 2022-2024)",Finance,1180.99,Internal Analytics Team,2022-08-12
+29,"Student Enrollment Statistics (Asia, 2020-2025)",Education,5706.23,Kaggle,2020-01-24
+30,"Hospital Patient Admissions (EU, 2016-2024)",Healthcare,3784.72,Research Institute,2022-10-04
+31,"Hospital Patient Admissions (Asia, 2018-2025)",Healthcare,7553.84,Public API,2024-08-05
+32,"Clinical Trial Outcomes (Global, 2020-2025)",Healthcare,4493.38,Government Open Data,2022-05-14
+33,"Software Bug Reports (US, 2016-2024)",Technology,1388.49,Kaggle,2021-12-27
+34,"Bank Loan Defaults (Global, 2016-2025)",Finance,7837.65,Government Open Data,2019-01-30
+35,"University Graduation Rates (Global, 2021-2025)",Education,617.19,Public API,2023-08-28
+36,"Road Accident Reports (US, 2021-2025)",Transportation,2379.11,Kaggle,2020-04-09
+37,"Traffic Flow Sensors (Asia, 2018-2023)",Transportation,7694.6,Internal Analytics Team,2018-04-11
+38,"Public Health Surveillance (EU, 2018-2023)",Healthcare,2798.19,Internal Analytics Team,2024-10-24
+39,"Global Stock Prices (Asia, 2016-2023)",Finance,6113.57,Internal Analytics Team,2020-12-10
+40,"Online Course Participation (Middle East, 2022-2024)",Education,7128.48,Kaggle,2021-05-22
+41,"Customer Purchase History (Global, 2018-2025)",Retail,1247.1,Kaggle,2024-10-05
+42,"Quarterly Revenue Reports (Global, 2016-2023)",Finance,2116.51,Kaggle,2019-08-29
+43,"Cloud Server Performance Logs (Middle East, 2015-2025)",Technology,4678.77,Government Open Data,2024-03-18
+44,"Traffic Flow Sensors (Asia, 2016-2023)",Transportation,1343.09,Kaggle,2020-11-23
+45,"University Graduation Rates (Asia, 2020-2024)",Education,3084.23,Public API,2019-01-15
+46,"Quarterly Revenue Reports (Middle East, 2016-2024)",Finance,690.42,Kaggle,2024-06-28
+47,"Quarterly Revenue Reports (US, 2016-2023)",Finance,2069.73,Kaggle,2024-12-26
+48,"Quarterly Revenue Reports (US, 2021-2024)",Finance,997.28,Public API,2018-06-14
+49,"School Performance Index (Asia, 2017-2023)",Education,6620.84,Research Institute,2022-03-02
+50,"Air Quality Measurements (Global, 2022-2024)",Environment,2920.68,Kaggle,2018-11-19
+51,"Quarterly Revenue Reports (Middle East, 2021-2025)",Finance,2473.16,Internal Analytics Team,2022-05-20
+52,"Clinical Trial Outcomes (Asia, 2016-2023)",Healthcare,515.74,Internal Analytics Team,2018-04-07
+53,"Medical Insurance Claims (Global, 2016-2024)",Healthcare,4488.17,Government Open Data,2022-10-16
+54,"AI Model Training Metrics (Global, 2018-2023)",Technology,5602.14,Internal Analytics Team,2024-09-09
+55,"School Performance Index (Global, 2022-2025)",Education,5417.13,Public API,2018-11-07
+56,"Cloud Server Performance Logs (Middle East, 2022-2024)",Technology,2995.62,Research Institute,2020-11-16
+57,"Public Health Surveillance (EU, 2016-2024)",Healthcare,7710.43,Public API,2019-01-11
+58,"Water Pollution Levels (Middle East, 2019-2025)",Environment,1436.53,Kaggle,2020-07-29
+59,"Product Pricing Trends (Global, 2020-2025)",Retail,7878.6,Internal Analytics Team,2019-06-14
+60,"Clinical Trial Outcomes (Asia, 2019-2023)",Healthcare,7243.19,Government Open Data,2020-12-27
+61,"Hospital Patient Admissions (EU, 2019-2023)",Healthcare,6748.31,Kaggle,2020-12-01
+62,"University Graduation Rates (Middle East, 2021-2024)",Education,3385.58,Public API,2024-01-25
+63,"Disease Incidence Records (EU, 2021-2023)",Healthcare,3889.91,Internal Analytics Team,2019-12-13
+64,"Medical Insurance Claims (Asia, 2018-2025)",Healthcare,713.17,Kaggle,2019-01-04
+65,"Clinical Trial Outcomes (Middle East, 2015-2025)",Healthcare,1734.03,Kaggle,2020-04-08
+66,"Flight Delay Statistics (Asia, 2018-2024)",Transportation,2736.17,Research Institute,2018-01-26
+67,"School Performance Index (Middle East, 2020-2025)",Education,4656.91,Government Open Data,2022-12-28
+68,"Vehicle Registration Records (EU, 2016-2024)",Transportation,6057.54,Public API,2022-02-19
+69,"Road Accident Reports (Middle East, 2022-2024)",Transportation,4556.13,Internal Analytics Team,2021-06-23
+70,"Climate Temperature Records (Asia, 2015-2024)",Environment,2724.44,Research Institute,2024-04-18
+71,"Public Transit Ridership (Asia, 2018-2025)",Transportation,5315.94,Government Open Data,2019-02-15
+72,"Consumer Credit Scores (Asia, 2020-2025)",Finance,3105.89,Research Institute,2024-04-11
+73,"Hospital Patient Admissions (Global, 2016-2024)",Healthcare,4736.67,Internal Analytics Team,2020-12-05
+74,"Water Pollution Levels (Middle East, 2015-2024)",Environment,1662.41,Public API,2021-05-24
+75,"Daily Sales Transactions (EU, 2015-2025)",Retail,7066.12,Public API,2021-10-01
+76,"Standardized Test Results (US, 2017-2023)",Education,5333.01,Internal Analytics Team,2021-12-21
+77,"Public Health Surveillance (US, 2016-2025)",Healthcare,876.56,Public API,2023-09-12
+78,"Quarterly Revenue Reports (Asia, 2021-2023)",Finance,4092.43,Internal Analytics Team,2023-07-22
+79,"Inventory Stock Levels (US, 2016-2023)",Retail,7005.65,Public API,2023-01-28
+80,"E-commerce Conversion Rates (US, 2020-2025)",Retail,364.89,Kaggle,2023-11-02
+81,"Quarterly Revenue Reports (US, 2015-2024)",Finance,2144.15,Research Institute,2024-05-03
+82,"Water Pollution Levels (EU, 2017-2025)",Environment,1827.24,Research Institute,2021-11-16
+83,"Online Course Participation (US, 2016-2023)",Education,2856.59,Research Institute,2019-06-09
+84,"Daily Sales Transactions (Middle East, 2022-2024)",Retail,1029.33,Public API,2018-01-03
+85,"Water Pollution Levels (Asia, 2021-2024)",Environment,4277.46,Internal Analytics Team,2021-05-23
+86,"Student Enrollment Statistics (Asia, 2016-2025)",Education,1744.52,Research Institute,2019-04-03
+87,"Clinical Trial Outcomes (Middle East, 2020-2023)",Healthcare,6085.57,Kaggle,2019-07-23
+88,"Traffic Flow Sensors (Asia, 2022-2025)",Transportation,4451.26,Internal Analytics Team,2022-06-28
+89,"AI Model Training Metrics (Global, 2022-2025)",Technology,5242.73,Public API,2024-09-18
+90,"Standardized Test Results (Middle East, 2015-2023)",Education,6938.2,Internal Analytics Team,2023-06-21
+91,"Quarterly Revenue Reports (Asia, 2019-2023)",Finance,4978.25,Public API,2024-10-20
+92,"Daily Sales Transactions (EU, 2021-2023)",Retail,4862.26,Research Institute,2020-04-26
+93,"Standardized Test Results (Middle East, 2016-2024)",Education,6254.12,Government Open Data,2018-02-05
+94,"Water Pollution Levels (Middle East, 2021-2024)",Environment,2604.04,Kaggle,2018-01-28
+95,"Global Stock Prices (EU, 2017-2025)",Finance,5289.19,Public API,2020-05-25
+96,"Carbon Emissions Data (Asia, 2018-2023)",Environment,2125.13,Kaggle,2021-11-28
+97,"Flight Delay Statistics (Global, 2016-2025)",Transportation,519.08,Public API,2024-09-09
+98,"Software Bug Reports (Global, 2017-2025)",Technology,3815.82,Kaggle,2020-10-11
+99,"Global Stock Prices (Global, 2021-2025)",Finance,5858.79,Public API,2023-09-27
+100,"Clinical Trial Outcomes (Middle East, 2015-2023)",Healthcare,6661.5,Internal Analytics Team,2023-11-16
+101,"University Graduation Rates (Middle East, 2021-2025)",Education,6644.63,Public API,2022-05-04
+102,"Water Pollution Levels (Asia, 2019-2025)",Environment,332.55,Research Institute,2018-06-05
+103,"Cloud Server Performance Logs (Middle East, 2019-2023)",Technology,1742.41,Government Open Data,2018-05-08
+104,"Road Accident Reports (US, 2022-2023)",Transportation,3603.24,Government Open Data,2021-09-19
+105,"Bank Loan Defaults (Asia, 2016-2023)",Finance,6052.62,Internal Analytics Team,2023-06-23
+106,"Flight Delay Statistics (US, 2020-2023)",Transportation,6193.67,Internal Analytics Team,2018-11-12
+107,"Road Accident Reports (EU, 2020-2023)",Transportation,4622.81,Public API,2019-12-29
+108,"University Graduation Rates (Middle East, 2018-2023)",Education,4450.24,Kaggle,2020-01-02
+109,"Disease Incidence Records (US, 2022-2025)",Healthcare,7134.07,Internal Analytics Team,2019-12-16
+110,"Student Enrollment Statistics (EU, 2020-2023)",Education,7565.72,Research Institute,2023-07-24
+111,"Bank Loan Defaults (Asia, 2015-2023)",Finance,1337.06,Government Open Data,2022-11-18
+112,"Clinical Trial Outcomes (Asia, 2020-2023)",Healthcare,7399.81,Research Institute,2021-07-30
+113,"Daily Sales Transactions (Global, 2019-2023)",Retail,6589.95,Internal Analytics Team,2023-06-18
+114,"Medical Insurance Claims (EU, 2015-2024)",Healthcare,6801.71,Internal Analytics Team,2024-12-01
+115,"Road Accident Reports (Middle East, 2020-2024)",Transportation,3286.61,Internal Analytics Team,2023-05-01
+116,"Customer Purchase History (Middle East, 2015-2025)",Retail,5529.51,Government Open Data,2024-10-12
+117,"Public Transit Ridership (Asia, 2021-2023)",Transportation,476.35,Research Institute,2021-01-19
+118,"Air Quality Measurements (EU, 2018-2024)",Environment,7992.16,Internal Analytics Team,2018-05-07
+119,"Medical Insurance Claims (US, 2018-2025)",Healthcare,462.72,Internal Analytics Team,2019-02-27
+120,"AI Model Training Metrics (US, 2022-2025)",Technology,7067.0,Government Open Data,2021-08-18
+121,"Cryptocurrency Transactions (Asia, 2020-2025)",Finance,730.71,Research Institute,2018-11-02
+122,"Air Quality Measurements (Asia, 2019-2023)",Environment,1144.67,Government Open Data,2019-02-26
+123,"Road Accident Reports (EU, 2015-2023)",Transportation,1452.89,Government Open Data,2024-03-20
+124,"Product Pricing Trends (Middle East, 2018-2025)",Retail,7363.11,Government Open Data,2021-11-25
+125,"Cryptocurrency Transactions (US, 2020-2023)",Finance,5576.05,Research Institute,2022-06-21
+126,"Customer Purchase History (Middle East, 2020-2024)",Retail,3620.11,Internal Analytics Team,2023-08-08
+127,"Cloud Server Performance Logs (EU, 2017-2023)",Technology,1765.34,Government Open Data,2022-10-16
+128,"Inventory Stock Levels (Asia, 2016-2025)",Retail,6144.62,Public API,2018-07-02
+129,"School Performance Index (Middle East, 2021-2024)",Education,1472.05,Internal Analytics Team,2024-02-02
+130,"Standardized Test Results (Asia, 2019-2024)",Education,4821.42,Public API,2021-11-26
+131,"School Performance Index (Asia, 2021-2024)",Education,5288.1,Kaggle,2021-11-16
+132,"Student Enrollment Statistics (Middle East, 2020-2023)",Education,4229.18,Kaggle,2019-05-21
+133,"Public Health Surveillance (EU, 2017-2024)",Healthcare,2713.18,Research Institute,2018-04-01
+134,"Standardized Test Results (Global, 2021-2025)",Education,1770.2,Kaggle,2019-05-09
+135,"Internet Traffic Statistics (US, 2018-2024)",Technology,1498.17,Public API,2024-12-22
+136,"Bank Loan Defaults (EU, 2021-2024)",Finance,5056.67,Kaggle,2019-06-05
+137,"Student Enrollment Statistics (Asia, 2018-2025)",Education,1275.42,Internal Analytics Team,2020-07-25
+138,"Medical Insurance Claims (Asia, 2021-2023)",Healthcare,483.35,Government Open Data,2024-01-11
+139,"Daily Sales Transactions (Middle East, 2016-2023)",Retail,7937.98,Kaggle,2024-07-20
+140,"Consumer Credit Scores (Asia, 2020-2023)",Finance,6166.24,Public API,2024-06-30
+141,"Flight Delay Statistics (Middle East, 2015-2023)",Transportation,781.34,Public API,2018-01-21
+142,"Student Enrollment Statistics (Global, 2016-2025)",Education,6953.1,Kaggle,2024-11-28
+143,"Public Transit Ridership (Global, 2020-2024)",Transportation,1144.91,Internal Analytics Team,2024-06-17
+144,"School Performance Index (Global, 2015-2025)",Education,3186.58,Internal Analytics Team,2019-08-23
+145,"Customer Purchase History (Global, 2016-2023)",Retail,1648.16,Government Open Data,2018-09-19
+146,"Road Accident Reports (Middle East, 2020-2025)",Transportation,2432.19,Kaggle,2022-01-16
+147,"Internet Traffic Statistics (EU, 2018-2023)",Technology,7145.09,Research Institute,2022-08-17
+148,"Water Pollution Levels (EU, 2015-2023)",Environment,1796.33,Government Open Data,2021-10-27
+149,"Mobile App Usage Analytics (EU, 2015-2023)",Technology,2357.29,Kaggle,2023-02-13
+150,"Daily Sales Transactions (Asia, 2016-2023)",Retail,3778.13,Government Open Data,2021-09-21
+151,"Cryptocurrency Transactions (Global, 2016-2023)",Finance,6095.98,Kaggle,2020-10-14
+152,"Software Bug Reports (Global, 2018-2024)",Technology,6501.9,Research Institute,2023-01-08
+153,"Clinical Trial Outcomes (US, 2017-2024)",Healthcare,6612.18,Kaggle,2019-06-06
+154,"Road Accident Reports (US, 2020-2023)",Transportation,6455.71,Government Open Data,2019-05-12
+155,"School Performance Index (US, 2019-2025)",Education,2876.64,Government Open Data,2023-08-16
+156,"Road Accident Reports (Middle East, 2019-2024)",Transportation,105.1,Internal Analytics Team,2024-09-02
+157,"Product Pricing Trends (EU, 2015-2023)",Retail,7932.52,Research Institute,2020-05-01
+158,"Water Pollution Levels (Global, 2017-2025)",Environment,3231.1,Research Institute,2022-04-17
+159,"Bank Loan Defaults (US, 2018-2024)",Finance,4104.34,Kaggle,2018-04-06
+160,"Water Pollution Levels (Middle East, 2020-2025)",Environment,2607.57,Kaggle,2021-05-25
+161,"Customer Purchase History (Middle East, 2018-2023)",Retail,4526.06,Internal Analytics Team,2023-05-04
+162,"Public Transit Ridership (Middle East, 2020-2023)",Transportation,737.75,Research Institute,2018-01-27
+163,"Public Transit Ridership (US, 2018-2024)",Transportation,689.65,Research Institute,2021-06-06
+164,"Climate Temperature Records (EU, 2018-2024)",Environment,17.73,Research Institute,2021-01-14
+165,"Water Pollution Levels (Middle East, 2019-2023)",Environment,5118.74,Research Institute,2021-01-13
+166,"Road Accident Reports (Middle East, 2022-2023)",Transportation,6883.93,Public API,2021-12-07
+167,"Water Pollution Levels (EU, 2017-2024)",Environment,6637.87,Kaggle,2023-10-28
+168,"Water Pollution Levels (EU, 2022-2025)",Environment,1613.53,Internal Analytics Team,2019-09-14
+169,"Clinical Trial Outcomes (Global, 2021-2024)",Healthcare,1085.2,Kaggle,2020-10-30
+170,"Wildlife Population Surveys (Asia, 2018-2024)",Environment,1267.91,Internal Analytics Team,2018-08-13
+171,"Public Transit Ridership (Middle East, 2015-2024)",Transportation,3009.17,Internal Analytics Team,2022-10-27
+172,"Disease Incidence Records (Middle East, 2021-2025)",Healthcare,3446.96,Kaggle,2019-02-16
+173,"Bank Loan Defaults (US, 2022-2023)",Finance,6869.25,Research Institute,2024-12-17
+174,"Online Course Participation (US, 2020-2023)",Education,5433.15,Kaggle,2021-09-10
+175,"School Performance Index (Global, 2018-2025)",Education,5368.61,Kaggle,2020-10-09
+176,"Bank Loan Defaults (Middle East, 2018-2025)",Finance,4349.1,Research Institute,2021-12-15
+177,"Medical Insurance Claims (Middle East, 2018-2023)",Healthcare,813.77,Public API,2020-05-23
+178,"Medical Insurance Claims (US, 2016-2023)",Healthcare,1578.44,Public API,2020-09-24
+179,"Public Transit Ridership (Global, 2019-2024)",Transportation,2006.71,Government Open Data,2022-01-21
+180,"Public Transit Ridership (Asia, 2015-2024)",Transportation,5159.84,Government Open Data,2024-01-28
+181,"Bank Loan Defaults (EU, 2016-2023)",Finance,7831.18,Research Institute,2024-06-21
+182,"Wildlife Population Surveys (Asia, 2022-2023)",Environment,687.65,Public API,2022-01-25
+183,"Mobile App Usage Analytics (Asia, 2022-2024)",Technology,353.62,Research Institute,2023-12-06
+184,"Public Transit Ridership (Global, 2015-2025)",Transportation,4345.62,Research Institute,2022-08-29
+185,"Customer Purchase History (EU, 2021-2024)",Retail,4243.21,Public API,2021-05-11
+186,"Flight Delay Statistics (EU, 2017-2025)",Transportation,4613.85,Kaggle,2023-12-17
+187,"Public Transit Ridership (US, 2015-2023)",Transportation,3785.24,Internal Analytics Team,2019-10-28
+188,"Quarterly Revenue Reports (Asia, 2019-2025)",Finance,6795.07,Kaggle,2021-12-23
+189,"Public Health Surveillance (EU, 2019-2023)",Healthcare,2043.0,Kaggle,2024-06-28
+190,"Cloud Server Performance Logs (Middle East, 2019-2024)",Technology,5219.73,Research Institute,2020-03-06
+191,"Vehicle Registration Records (US, 2020-2023)",Transportation,7066.37,Government Open Data,2023-11-25
+192,"Online Course Participation (Asia, 2017-2023)",Education,3387.81,Public API,2023-09-16
+193,"University Graduation Rates (Asia, 2018-2023)",Education,2969.64,Government Open Data,2020-11-06
+194,"Water Pollution Levels (EU, 2015-2024)",Environment,3883.26,Research Institute,2021-09-17
+195,"Public Transit Ridership (Asia, 2015-2024)",Transportation,6210.32,Public API,2018-05-03
+196,"Student Enrollment Statistics (Global, 2020-2025)",Education,6924.43,Internal Analytics Team,2022-12-21
+197,"Vehicle Registration Records (Global, 2018-2025)",Transportation,1483.05,Kaggle,2019-10-26
+198,"University Graduation Rates (Asia, 2021-2024)",Education,4684.38,Research Institute,2021-08-25
+199,"University Graduation Rates (Asia, 2015-2023)",Education,7157.27,Internal Analytics Team,2022-09-24
+200,"Daily Sales Transactions (Asia, 2016-2025)",Retail,3393.99,Government Open Data,2019-04-17
+201,"Flight Delay Statistics (Global, 2017-2023)",Transportation,3696.84,Internal Analytics Team,2023-01-11
+202,"School Performance Index (Middle East, 2019-2025)",Education,4297.81,Government Open Data,2024-05-27
+203,"Consumer Credit Scores (Global, 2021-2023)",Finance,828.94,Research Institute,2018-01-05
+204,"Wildlife Population Surveys (Global, 2022-2023)",Environment,506.66,Government Open Data,2022-12-20
+205,"Student Enrollment Statistics (US, 2015-2025)",Education,2308.83,Public API,2023-10-16
+206,"Water Pollution Levels (Asia, 2019-2025)",Environment,7694.79,Research Institute,2020-10-03
+207,"Standardized Test Results (EU, 2017-2025)",Education,7234.05,Public API,2018-05-17
+208,"Product Pricing Trends (EU, 2015-2024)",Retail,2384.28,Kaggle,2022-03-19
+209,"Carbon Emissions Data (Global, 2020-2024)",Environment,3323.38,Research Institute,2023-08-16
+210,"Standardized Test Results (Global, 2015-2024)",Education,5785.67,Government Open Data,2019-01-27
+211,"Daily Sales Transactions (EU, 2020-2025)",Retail,7427.33,Internal Analytics Team,2019-09-22
+212,"Global Stock Prices (US, 2016-2024)",Finance,7891.73,Research Institute,2020-02-06
+213,"Wildlife Population Surveys (Global, 2021-2024)",Environment,7623.41,Kaggle,2019-02-04
+214,"Customer Purchase History (EU, 2022-2023)",Retail,489.56,Internal Analytics Team,2022-12-12
+215,"Water Pollution Levels (Middle East, 2020-2023)",Environment,183.6,Research Institute,2024-10-27
+216,"Software Bug Reports (Middle East, 2019-2023)",Technology,1778.0,Research Institute,2020-10-09
+217,"Product Pricing Trends (Asia, 2019-2024)",Retail,1535.43,Public API,2021-08-24
+218,"Flight Delay Statistics (US, 2016-2024)",Transportation,2964.24,Internal Analytics Team,2024-10-15
+219,"Air Quality Measurements (Global, 2016-2025)",Environment,6287.64,Research Institute,2024-10-14
+220,"Hospital Patient Admissions (EU, 2016-2023)",Healthcare,3697.08,Kaggle,2020-05-18
+221,"Mobile App Usage Analytics (Asia, 2015-2024)",Technology,2165.27,Research Institute,2020-03-18
+222,"University Graduation Rates (Global, 2015-2023)",Education,3419.02,Public API,2021-09-16
+223,"Bank Loan Defaults (Asia, 2019-2025)",Finance,58.42,Government Open Data,2018-03-10
+224,"Vehicle Registration Records (Middle East, 2015-2023)",Transportation,3523.57,Public API,2020-12-29
+225,"Traffic Flow Sensors (Middle East, 2019-2023)",Transportation,6252.24,Government Open Data,2024-02-15
+226,"Student Enrollment Statistics (Global, 2015-2025)",Education,1746.39,Public API,2023-08-04
+227,"Student Enrollment Statistics (Middle East, 2017-2025)",Education,1148.23,Internal Analytics Team,2023-09-11
+228,"Wildlife Population Surveys (US, 2021-2023)",Environment,4712.56,Research Institute,2021-03-09
+229,"Medical Insurance Claims (Middle East, 2016-2024)",Healthcare,5829.39,Public API,2023-04-22
+230,"Customer Purchase History (Middle East, 2020-2025)",Retail,5951.6,Kaggle,2018-01-14
+231,"Hospital Patient Admissions (EU, 2015-2024)",Healthcare,1930.39,Kaggle,2018-03-07
+232,"Climate Temperature Records (Global, 2017-2025)",Environment,7703.56,Research Institute,2024-05-03
+233,"Disease Incidence Records (EU, 2015-2023)",Healthcare,7802.26,Public API,2019-06-08
+234,"Student Enrollment Statistics (Middle East, 2018-2024)",Education,2952.79,Internal Analytics Team,2023-05-09
+235,"Wildlife Population Surveys (Global, 2016-2024)",Environment,2999.97,Public API,2022-11-14
+236,"Public Health Surveillance (Global, 2021-2023)",Healthcare,7380.99,Kaggle,2019-06-09
+237,"Public Transit Ridership (Asia, 2015-2025)",Transportation,1623.88,Kaggle,2020-03-25
+238,"Public Health Surveillance (Asia, 2019-2024)",Healthcare,6661.49,Internal Analytics Team,2019-10-29
+239,"Consumer Credit Scores (Asia, 2021-2024)",Finance,5549.11,Public API,2024-05-17
+240,"Global Stock Prices (Middle East, 2021-2024)",Finance,1413.08,Internal Analytics Team,2021-01-28
+241,"Air Quality Measurements (Asia, 2016-2024)",Environment,1999.07,Kaggle,2024-12-11
+242,"Student Enrollment Statistics (Asia, 2017-2023)",Education,7989.82,Internal Analytics Team,2018-11-26
+243,"Flight Delay Statistics (US, 2015-2025)",Transportation,2998.96,Government Open Data,2023-04-02
+244,"AI Model Training Metrics (US, 2017-2023)",Technology,5958.46,Kaggle,2018-07-05
+245,"Daily Sales Transactions (EU, 2022-2023)",Retail,6418.03,Public API,2022-04-16
+246,"Online Course Participation (EU, 2016-2024)",Education,291.22,Public API,2024-12-18
+247,"Quarterly Revenue Reports (EU, 2022-2024)",Finance,5100.58,Internal Analytics Team,2020-05-28
+248,"Cloud Server Performance Logs (Asia, 2018-2023)",Technology,5141.04,Research Institute,2021-05-17
+249,"Customer Purchase History (US, 2022-2023)",Retail,2561.68,Government Open Data,2022-08-13
+250,"Student Enrollment Statistics (US, 2021-2025)",Education,988.22,Research Institute,2022-02-12
+251,"Global Stock Prices (US, 2016-2023)",Finance,3701.7,Internal Analytics Team,2024-04-28
+252,"Internet Traffic Statistics (Middle East, 2020-2023)",Technology,6115.26,Government Open Data,2018-06-03
+253,"Mobile App Usage Analytics (US, 2016-2024)",Technology,2877.45,Kaggle,2023-10-08
+254,"Wildlife Population Surveys (Middle East, 2019-2025)",Environment,5224.95,Government Open Data,2020-10-05
+255,"Internet Traffic Statistics (Global, 2022-2023)",Technology,301.9,Public API,2023-07-04
+256,"Public Health Surveillance (Asia, 2019-2025)",Healthcare,3587.69,Government Open Data,2020-12-10
+257,"University Graduation Rates (EU, 2020-2023)",Education,6366.12,Research Institute,2018-01-25
+258,"Customer Purchase History (Asia, 2022-2024)",Retail,5522.22,Research Institute,2023-11-07
+259,"School Performance Index (US, 2016-2025)",Education,2941.98,Government Open Data,2022-04-29
+260,"Inventory Stock Levels (US, 2022-2025)",Retail,670.2,Government Open Data,2018-04-25
+261,"Student Enrollment Statistics (Global, 2019-2025)",Education,2975.86,Kaggle,2019-10-05
+262,"Medical Insurance Claims (US, 2017-2025)",Healthcare,2187.89,Government Open Data,2018-03-10
+263,"Bank Loan Defaults (Asia, 2021-2024)",Finance,7315.76,Public API,2023-01-06
+264,"Software Bug Reports (Global, 2020-2025)",Technology,3585.52,Internal Analytics Team,2019-06-14
+265,"Disease Incidence Records (US, 2017-2024)",Healthcare,2818.76,Public API,2024-09-23
+266,"Bank Loan Defaults (Asia, 2020-2024)",Finance,5919.23,Government Open Data,2024-10-23
+267,"Customer Purchase History (Asia, 2018-2023)",Retail,4665.57,Public API,2022-03-02
+268,"Cryptocurrency Transactions (EU, 2016-2025)",Finance,2322.34,Internal Analytics Team,2020-02-04
+269,"Cryptocurrency Transactions (Middle East, 2019-2025)",Finance,2381.3,Kaggle,2019-10-30
+270,"Global Stock Prices (Global, 2018-2025)",Finance,1456.89,Internal Analytics Team,2023-05-04
+271,"Bank Loan Defaults (EU, 2018-2023)",Finance,6426.42,Kaggle,2024-07-11
+272,"Disease Incidence Records (Middle East, 2016-2024)",Healthcare,2621.27,Research Institute,2022-11-10
+273,"Inventory Stock Levels (Asia, 2020-2023)",Retail,4041.61,Kaggle,2022-07-07
+274,"Flight Delay Statistics (Middle East, 2016-2023)",Transportation,6847.81,Kaggle,2020-09-13
+275,"Clinical Trial Outcomes (EU, 2022-2025)",Healthcare,951.13,Research Institute,2019-09-20
+276,"University Graduation Rates (US, 2019-2023)",Education,1043.73,Kaggle,2021-07-27
+277,"Water Pollution Levels (EU, 2016-2025)",Environment,4140.82,Kaggle,2018-02-21
+278,"Cloud Server Performance Logs (Global, 2017-2024)",Technology,680.66,Kaggle,2018-04-27
+279,"School Performance Index (Asia, 2017-2025)",Education,5785.74,Government Open Data,2024-09-29
+280,"Vehicle Registration Records (Asia, 2022-2025)",Transportation,5523.5,Research Institute,2020-09-24
+281,"Air Quality Measurements (EU, 2015-2024)",Environment,7177.71,Government Open Data,2019-10-12
+282,"Quarterly Revenue Reports (Middle East, 2022-2025)",Finance,3785.4,Government Open Data,2018-07-27
+283,"Clinical Trial Outcomes (US, 2019-2025)",Healthcare,3673.36,Kaggle,2019-03-13
+284,"Air Quality Measurements (Global, 2017-2023)",Environment,768.71,Public API,2024-11-26
+285,"AI Model Training Metrics (Global, 2017-2024)",Technology,2850.75,Government Open Data,2022-01-12
+286,"Hospital Patient Admissions (Asia, 2017-2025)",Healthcare,7492.74,Government Open Data,2024-08-15
+287,"Clinical Trial Outcomes (EU, 2015-2023)",Healthcare,2295.28,Public API,2020-09-17
+288,"Software Bug Reports (Middle East, 2022-2025)",Technology,7474.35,Government Open Data,2021-02-17
+289,"Customer Purchase History (US, 2016-2023)",Retail,7433.74,Public API,2020-07-17
+290,"Public Transit Ridership (US, 2016-2025)",Transportation,6315.88,Internal Analytics Team,2024-02-01
+291,"School Performance Index (Middle East, 2017-2023)",Education,4234.8,Research Institute,2022-08-21
+292,"Public Health Surveillance (Global, 2015-2023)",Healthcare,5286.33,Public API,2023-03-26
+293,"Wildlife Population Surveys (Middle East, 2017-2024)",Environment,5121.8,Internal Analytics Team,2018-05-21
+294,"Medical Insurance Claims (Middle East, 2016-2023)",Healthcare,4546.64,Research Institute,2024-12-09
+295,"Medical Insurance Claims (EU, 2016-2023)",Healthcare,3579.42,Kaggle,2022-11-04
+296,"Student Enrollment Statistics (EU, 2020-2025)",Education,3629.15,Public API,2021-10-28
+297,"Standardized Test Results (Global, 2019-2024)",Education,3372.45,Research Institute,2022-11-11
+298,"Public Transit Ridership (Asia, 2022-2024)",Transportation,3881.95,Public API,2019-09-28
+299,"Air Quality Measurements (Global, 2022-2025)",Environment,4412.73,Research Institute,2023-01-01
+300,"Road Accident Reports (Global, 2021-2024)",Transportation,2431.1,Research Institute,2020-09-25
+301,"Wildlife Population Surveys (Asia, 2015-2025)",Environment,3126.1,Public API,2023-07-01
+302,"Student Enrollment Statistics (Middle East, 2021-2024)",Education,5966.5,Research Institute,2024-05-15
+303,"Water Pollution Levels (EU, 2016-2023)",Environment,323.65,Public API,2024-07-13
+304,"Public Transit Ridership (Asia, 2016-2023)",Transportation,6154.86,Kaggle,2023-08-19
+305,"Consumer Credit Scores (EU, 2017-2024)",Finance,3735.72,Kaggle,2020-02-16
+306,"Standardized Test Results (Asia, 2020-2024)",Education,3106.77,Internal Analytics Team,2020-06-25
+307,"Student Enrollment Statistics (Asia, 2018-2024)",Education,7417.9,Internal Analytics Team,2024-11-09
+308,"Wildlife Population Surveys (EU, 2020-2023)",Environment,7998.39,Kaggle,2019-11-20
+309,"Flight Delay Statistics (Asia, 2020-2023)",Transportation,5625.8,Public API,2023-03-10
+310,"School Performance Index (Asia, 2022-2024)",Education,6653.85,Public API,2020-11-10
+311,"Cryptocurrency Transactions (Asia, 2020-2025)",Finance,2468.44,Government Open Data,2023-10-08
+312,"Public Transit Ridership (Asia, 2017-2024)",Transportation,5343.92,Government Open Data,2018-07-22
+313,"Student Enrollment Statistics (Middle East, 2016-2023)",Education,5579.87,Research Institute,2021-04-26
+314,"Cloud Server Performance Logs (Global, 2021-2024)",Technology,5519.53,Public API,2023-04-20
+315,"Consumer Credit Scores (US, 2019-2024)",Finance,55.37,Kaggle,2023-03-05
+316,"E-commerce Conversion Rates (US, 2021-2025)",Retail,855.03,Government Open Data,2018-11-18
+317,"Cryptocurrency Transactions (Middle East, 2018-2024)",Finance,2934.02,Government Open Data,2022-01-27
+318,"Clinical Trial Outcomes (Global, 2018-2024)",Healthcare,828.9,Research Institute,2018-02-21
+319,"Disease Incidence Records (EU, 2021-2024)",Healthcare,4539.39,Public API,2021-12-22
+320,"Hospital Patient Admissions (EU, 2016-2024)",Healthcare,77.55,Research Institute,2018-05-16
+321,"Disease Incidence Records (Asia, 2022-2023)",Healthcare,2925.53,Public API,2021-03-21
+322,"Student Enrollment Statistics (EU, 2015-2025)",Education,7728.44,Government Open Data,2021-02-16
+323,"Inventory Stock Levels (Global, 2016-2024)",Retail,2338.02,Kaggle,2018-08-25
+324,"Hospital Patient Admissions (Global, 2019-2023)",Healthcare,3025.75,Government Open Data,2018-08-06
+325,"Public Transit Ridership (EU, 2016-2024)",Transportation,2019.12,Internal Analytics Team,2018-10-19
+326,"University Graduation Rates (Global, 2016-2024)",Education,5625.87,Kaggle,2020-07-17
+327,"Inventory Stock Levels (Global, 2016-2024)",Retail,608.16,Internal Analytics Team,2022-11-07
+328,"Vehicle Registration Records (EU, 2021-2025)",Transportation,4391.24,Internal Analytics Team,2021-04-21
+329,"Vehicle Registration Records (Global, 2022-2025)",Transportation,6379.92,Public API,2021-11-12
+330,"Online Course Participation (EU, 2015-2025)",Education,5428.97,Government Open Data,2021-08-09
+331,"Daily Sales Transactions (Global, 2022-2023)",Retail,3413.99,Government Open Data,2024-03-17
+332,"Inventory Stock Levels (US, 2018-2023)",Retail,2311.24,Internal Analytics Team,2024-01-19
+333,"Carbon Emissions Data (Middle East, 2019-2025)",Environment,1665.97,Internal Analytics Team,2021-12-10
+334,"University Graduation Rates (US, 2015-2025)",Education,3022.95,Research Institute,2019-01-03
+335,"Traffic Flow Sensors (Global, 2015-2025)",Transportation,5199.69,Internal Analytics Team,2023-08-24
+336,"Air Quality Measurements (Asia, 2015-2023)",Environment,5373.06,Government Open Data,2022-03-11
+337,"Climate Temperature Records (EU, 2020-2024)",Environment,7916.34,Research Institute,2021-11-22
+338,"Consumer Credit Scores (Middle East, 2020-2025)",Finance,5108.33,Research Institute,2018-07-12
+339,"Software Bug Reports (Global, 2021-2025)",Technology,5923.69,Public API,2022-03-24
+340,"Road Accident Reports (Asia, 2018-2023)",Transportation,5627.44,Internal Analytics Team,2024-07-10
+341,"Global Stock Prices (Global, 2018-2024)",Finance,5299.1,Internal Analytics Team,2023-11-19
+342,"Student Enrollment Statistics (EU, 2017-2024)",Education,1969.29,Public API,2018-02-25
+343,"Daily Sales Transactions (Middle East, 2022-2024)",Retail,4321.69,Government Open Data,2018-12-28
+344,"University Graduation Rates (Global, 2017-2023)",Education,6452.88,Research Institute,2019-09-24
+345,"School Performance Index (Middle East, 2021-2025)",Education,7730.75,Research Institute,2023-08-05
+346,"Standardized Test Results (Global, 2020-2023)",Education,398.57,Government Open Data,2020-09-21
+347,"Clinical Trial Outcomes (Global, 2017-2024)",Healthcare,2483.87,Public API,2018-02-09
+348,"E-commerce Conversion Rates (US, 2020-2023)",Retail,2019.33,Research Institute,2021-08-11
+349,"Wildlife Population Surveys (Global, 2015-2025)",Environment,7884.46,Public API,2023-04-09
+350,"Vehicle Registration Records (Global, 2021-2023)",Transportation,5341.18,Public API,2022-08-04
+351,"Carbon Emissions Data (Asia, 2019-2024)",Environment,1949.26,Kaggle,2022-02-06
+352,"Cryptocurrency Transactions (Global, 2020-2024)",Finance,4518.14,Public API,2023-08-09
+353,"Student Enrollment Statistics (US, 2015-2025)",Education,1484.07,Public API,2021-07-17
+354,"Traffic Flow Sensors (US, 2020-2025)",Transportation,7357.68,Internal Analytics Team,2018-02-26
+355,"AI Model Training Metrics (Middle East, 2015-2024)",Technology,397.54,Research Institute,2023-12-02
+356,"Hospital Patient Admissions (Asia, 2022-2024)",Healthcare,5692.14,Internal Analytics Team,2019-11-24
+357,"Online Course Participation (Middle East, 2022-2025)",Education,1547.65,Research Institute,2022-06-21
+358,"School Performance Index (Global, 2016-2025)",Education,7494.16,Government Open Data,2020-01-24
+359,"Daily Sales Transactions (Middle East, 2021-2023)",Retail,2538.84,Public API,2018-01-07
+360,"School Performance Index (US, 2017-2023)",Education,3531.87,Kaggle,2024-05-18
+361,"Global Stock Prices (Middle East, 2019-2023)",Finance,7087.48,Government Open Data,2021-08-30
+362,"Daily Sales Transactions (Middle East, 2016-2023)",Retail,4796.63,Internal Analytics Team,2020-01-15
+363,"University Graduation Rates (Middle East, 2020-2024)",Education,3521.72,Kaggle,2021-01-17
+364,"Vehicle Registration Records (Global, 2019-2023)",Transportation,3838.5,Internal Analytics Team,2023-04-29
+365,"University Graduation Rates (EU, 2019-2025)",Education,4897.07,Public API,2022-08-19
+366,"Cloud Server Performance Logs (US, 2016-2023)",Technology,7375.06,Research Institute,2018-05-06
+367,"Cloud Server Performance Logs (Asia, 2017-2024)",Technology,2518.86,Government Open Data,2023-09-21
+368,"Medical Insurance Claims (Middle East, 2020-2023)",Healthcare,51.5,Internal Analytics Team,2022-09-21
+369,"Cryptocurrency Transactions (EU, 2016-2023)",Finance,889.42,Government Open Data,2023-11-19
+370,"University Graduation Rates (Middle East, 2021-2024)",Education,4442.9,Public API,2024-04-22
+371,"Disease Incidence Records (Asia, 2022-2023)",Healthcare,1660.35,Government Open Data,2018-03-13
+372,"Clinical Trial Outcomes (US, 2017-2025)",Healthcare,635.97,Government Open Data,2018-10-03
+373,"Cloud Server Performance Logs (Middle East, 2022-2023)",Technology,2504.99,Public API,2019-12-07
+374,"Public Transit Ridership (Global, 2018-2025)",Transportation,3270.14,Kaggle,2024-06-18
+375,"Carbon Emissions Data (EU, 2015-2024)",Environment,7643.82,Kaggle,2023-07-23
+376,"Daily Sales Transactions (Middle East, 2015-2025)",Retail,6060.91,Public API,2019-03-08
+377,"Software Bug Reports (EU, 2016-2024)",Technology,6018.78,Government Open Data,2019-02-20
+378,"Standardized Test Results (Asia, 2020-2024)",Education,4589.58,Public API,2022-10-24
+379,"Medical Insurance Claims (US, 2015-2024)",Healthcare,56.05,Kaggle,2019-02-22
+380,"Online Course Participation (EU, 2018-2024)",Education,977.53,Kaggle,2023-02-03
+381,"Air Quality Measurements (EU, 2022-2025)",Environment,1495.73,Government Open Data,2019-03-25
+382,"Product Pricing Trends (Asia, 2017-2025)",Retail,1547.4,Research Institute,2020-04-26
+383,"E-commerce Conversion Rates (Global, 2020-2024)",Retail,7242.74,Public API,2018-07-16
+384,"School Performance Index (Global, 2015-2024)",Education,423.08,Government Open Data,2023-11-08
+385,"Water Pollution Levels (US, 2018-2024)",Environment,5213.02,Government Open Data,2022-12-13
+386,"Cloud Server Performance Logs (Global, 2021-2024)",Technology,5703.91,Kaggle,2018-12-24
+387,"Wildlife Population Surveys (Middle East, 2022-2023)",Environment,1712.11,Research Institute,2018-08-14
+388,"Climate Temperature Records (Middle East, 2017-2024)",Environment,3927.19,Research Institute,2018-03-05
+389,"Online Course Participation (US, 2017-2025)",Education,380.58,Research Institute,2019-11-24
+390,"Software Bug Reports (US, 2022-2025)",Technology,2234.71,Internal Analytics Team,2020-01-16
+391,"Vehicle Registration Records (Global, 2016-2024)",Transportation,4450.16,Internal Analytics Team,2022-10-01
+392,"Traffic Flow Sensors (EU, 2016-2024)",Transportation,6636.64,Government Open Data,2018-04-14
+393,"Cryptocurrency Transactions (Middle East, 2022-2024)",Finance,3800.64,Research Institute,2021-08-01
+394,"Medical Insurance Claims (Global, 2020-2024)",Healthcare,472.97,Government Open Data,2021-06-17
+395,"Traffic Flow Sensors (Global, 2021-2024)",Transportation,6194.91,Internal Analytics Team,2020-01-06
+396,"Daily Sales Transactions (EU, 2019-2025)",Retail,4550.53,Research Institute,2019-10-01
+397,"Customer Purchase History (Global, 2018-2023)",Retail,1746.38,Internal Analytics Team,2021-06-20
+398,"Bank Loan Defaults (US, 2016-2024)",Finance,6622.22,Public API,2024-06-18
+399,"Mobile App Usage Analytics (US, 2016-2024)",Technology,1637.6,Public API,2018-07-07
+400,"Medical Insurance Claims (Asia, 2022-2024)",Healthcare,905.95,Public API,2018-08-09
+401,"Daily Sales Transactions (Middle East, 2021-2025)",Retail,583.43,Internal Analytics Team,2022-12-11
+402,"Wildlife Population Surveys (EU, 2016-2025)",Environment,6047.36,Research Institute,2023-03-05
+403,"Air Quality Measurements (Middle East, 2015-2023)",Environment,3838.39,Internal Analytics Team,2023-07-18
+404,"Student Enrollment Statistics (Asia, 2016-2023)",Education,3305.96,Government Open Data,2019-12-31
+405,"Internet Traffic Statistics (EU, 2019-2023)",Technology,4416.32,Government Open Data,2023-05-30
+406,"Cryptocurrency Transactions (EU, 2018-2023)",Finance,6269.06,Internal Analytics Team,2018-05-03
+407,"Daily Sales Transactions (Global, 2016-2023)",Retail,4056.29,Government Open Data,2022-10-12
+408,"School Performance Index (EU, 2016-2023)",Education,67.91,Internal Analytics Team,2019-08-30
+409,"Clinical Trial Outcomes (Asia, 2015-2023)",Healthcare,4098.42,Government Open Data,2021-06-22
+410,"Disease Incidence Records (EU, 2016-2023)",Healthcare,4150.08,Research Institute,2019-01-25
+411,"Clinical Trial Outcomes (US, 2021-2024)",Healthcare,2672.5,Government Open Data,2021-04-19
+412,"Disease Incidence Records (Global, 2021-2023)",Healthcare,3095.79,Public API,2018-12-14
+413,"Global Stock Prices (US, 2019-2023)",Finance,7765.13,Research Institute,2018-05-10
+414,"Air Quality Measurements (Global, 2016-2025)",Environment,6258.31,Kaggle,2020-08-20
+415,"Cryptocurrency Transactions (EU, 2021-2023)",Finance,6824.63,Public API,2023-09-05
+416,"Public Health Surveillance (Global, 2016-2025)",Healthcare,3815.72,Internal Analytics Team,2021-06-03
+417,"School Performance Index (Global, 2017-2023)",Education,4077.56,Public API,2022-06-10
+418,"Product Pricing Trends (Middle East, 2017-2023)",Retail,7318.24,Government Open Data,2021-11-27
+419,"Product Pricing Trends (EU, 2022-2023)",Retail,1062.44,Public API,2022-10-14
+420,"University Graduation Rates (Middle East, 2016-2024)",Education,4484.2,Government Open Data,2018-06-30
+421,"Disease Incidence Records (EU, 2020-2023)",Healthcare,3078.66,Kaggle,2024-01-18
+422,"Public Transit Ridership (EU, 2018-2024)",Transportation,398.66,Kaggle,2021-05-31
+423,"Traffic Flow Sensors (US, 2020-2025)",Transportation,7104.27,Research Institute,2023-09-22
+424,"E-commerce Conversion Rates (Middle East, 2020-2025)",Retail,1092.21,Research Institute,2022-07-13
+425,"Global Stock Prices (Global, 2020-2025)",Finance,444.02,Kaggle,2023-09-18
+426,"Vehicle Registration Records (Middle East, 2015-2025)",Transportation,475.26,Government Open Data,2023-09-25
+427,"Quarterly Revenue Reports (Middle East, 2020-2023)",Finance,6606.49,Kaggle,2021-08-15
+428,"Public Health Surveillance (EU, 2020-2024)",Healthcare,7628.49,Kaggle,2022-04-08
+429,"University Graduation Rates (Asia, 2015-2023)",Education,6802.16,Kaggle,2018-03-30
+430,"Mobile App Usage Analytics (US, 2022-2025)",Technology,1746.94,Public API,2023-05-11
+431,"Vehicle Registration Records (Middle East, 2021-2025)",Transportation,3196.96,Government Open Data,2018-03-02
+432,"Air Quality Measurements (EU, 2017-2024)",Environment,4896.98,Kaggle,2018-04-02
+433,"Medical Insurance Claims (US, 2017-2023)",Healthcare,7824.15,Research Institute,2018-06-26
+434,"Cloud Server Performance Logs (EU, 2022-2024)",Technology,5084.77,Government Open Data,2019-05-21
+435,"Software Bug Reports (EU, 2018-2024)",Technology,7351.82,Government Open Data,2023-05-18
+436,"Global Stock Prices (Global, 2019-2023)",Finance,3291.7,Internal Analytics Team,2024-03-27
+437,"Clinical Trial Outcomes (US, 2015-2023)",Healthcare,3390.73,Government Open Data,2020-08-08
+438,"Online Course Participation (US, 2016-2025)",Education,7235.3,Research Institute,2020-08-05
+439,"University Graduation Rates (US, 2020-2023)",Education,5870.31,Government Open Data,2021-08-19
+440,"University Graduation Rates (Global, 2022-2025)",Education,3541.36,Government Open Data,2020-06-16
+441,"Consumer Credit Scores (Middle East, 2017-2025)",Finance,3539.47,Public API,2024-12-15
+442,"Public Health Surveillance (Asia, 2018-2023)",Healthcare,7902.18,Research Institute,2022-05-16
+443,"University Graduation Rates (Asia, 2016-2024)",Education,3660.64,Research Institute,2018-10-09
+444,"Disease Incidence Records (Middle East, 2015-2023)",Healthcare,5589.39,Kaggle,2021-03-07
+445,"School Performance Index (Global, 2016-2023)",Education,4328.07,Research Institute,2018-03-03
+446,"Student Enrollment Statistics (Asia, 2019-2024)",Education,4202.37,Kaggle,2024-12-06
+447,"Software Bug Reports (Global, 2016-2025)",Technology,4378.97,Research Institute,2018-10-14
+448,"AI Model Training Metrics (Asia, 2018-2023)",Technology,7554.94,Public API,2020-09-23
+449,"Online Course Participation (Asia, 2015-2025)",Education,7347.98,Internal Analytics Team,2023-09-10
+450,"Wildlife Population Surveys (Asia, 2017-2025)",Environment,5084.53,Public API,2024-03-05
+451,"Traffic Flow Sensors (US, 2018-2025)",Transportation,167.2,Kaggle,2023-07-11
+452,"Inventory Stock Levels (Global, 2017-2025)",Retail,2903.09,Research Institute,2021-05-24
+453,"Software Bug Reports (EU, 2021-2023)",Technology,849.75,Research Institute,2021-07-18
+454,"Bank Loan Defaults (Asia, 2015-2024)",Finance,2318.78,Public API,2018-11-26
+455,"Consumer Credit Scores (US, 2018-2025)",Finance,7496.93,Internal Analytics Team,2019-11-25
+456,"Flight Delay Statistics (Global, 2017-2023)",Transportation,4785.64,Kaggle,2020-09-22
+457,"Wildlife Population Surveys (EU, 2015-2025)",Environment,3865.35,Government Open Data,2024-12-15
+458,"Vehicle Registration Records (Global, 2019-2025)",Transportation,6077.02,Government Open Data,2020-07-24
+459,"Water Pollution Levels (US, 2015-2023)",Environment,4767.14,Public API,2022-05-12
+460,"Inventory Stock Levels (Global, 2015-2024)",Retail,417.23,Internal Analytics Team,2018-10-15
+461,"Standardized Test Results (US, 2017-2025)",Education,7423.47,Research Institute,2024-03-21
+462,"Public Health Surveillance (EU, 2019-2025)",Healthcare,2466.78,Research Institute,2021-04-23
+463,"Daily Sales Transactions (US, 2020-2025)",Retail,2613.49,Research Institute,2021-04-12
+464,"Student Enrollment Statistics (US, 2020-2025)",Education,6822.51,Public API,2020-02-26
+465,"Climate Temperature Records (Global, 2020-2024)",Environment,929.56,Kaggle,2023-03-10
+466,"Climate Temperature Records (Asia, 2019-2024)",Environment,4854.97,Government Open Data,2021-04-17
+467,"School Performance Index (US, 2021-2023)",Education,2408.41,Internal Analytics Team,2018-08-15
+468,"Software Bug Reports (EU, 2015-2025)",Technology,1984.94,Public API,2019-02-05
+469,"Wildlife Population Surveys (EU, 2021-2025)",Environment,2128.97,Research Institute,2020-07-14
+470,"Customer Purchase History (Global, 2017-2025)",Retail,2032.71,Public API,2020-02-24
+471,"Hospital Patient Admissions (Global, 2021-2024)",Healthcare,7025.39,Research Institute,2018-05-11
+472,"Student Enrollment Statistics (US, 2021-2023)",Education,3665.88,Kaggle,2024-09-09
+473,"Hospital Patient Admissions (Asia, 2019-2025)",Healthcare,5396.96,Internal Analytics Team,2024-11-11
+474,"Air Quality Measurements (US, 2020-2024)",Environment,5193.51,Kaggle,2023-03-09
+475,"Student Enrollment Statistics (Middle East, 2015-2025)",Education,4057.83,Internal Analytics Team,2024-05-24
+476,"School Performance Index (Middle East, 2019-2025)",Education,440.88,Government Open Data,2018-05-05
+477,"Customer Purchase History (Middle East, 2019-2024)",Retail,6566.3,Public API,2020-09-25
+478,"Product Pricing Trends (Middle East, 2022-2024)",Retail,340.81,Kaggle,2023-10-12
+479,"AI Model Training Metrics (Asia, 2017-2023)",Technology,2769.84,Public API,2019-03-16
+480,"Public Transit Ridership (EU, 2020-2024)",Transportation,7211.11,Research Institute,2019-04-26
+481,"Mobile App Usage Analytics (Asia, 2019-2023)",Technology,3889.12,Internal Analytics Team,2020-08-23
+482,"Road Accident Reports (Middle East, 2019-2024)",Transportation,7793.22,Kaggle,2022-06-07
+483,"Cryptocurrency Transactions (EU, 2015-2023)",Finance,1210.01,Research Institute,2021-08-24
+484,"Standardized Test Results (Middle East, 2017-2024)",Education,3414.15,Government Open Data,2021-12-22
+485,"Carbon Emissions Data (Asia, 2015-2024)",Environment,4935.18,Public API,2024-01-21
+486,"Medical Insurance Claims (Asia, 2020-2024)",Healthcare,1413.95,Public API,2018-10-27
+487,"Hospital Patient Admissions (Middle East, 2017-2024)",Healthcare,2354.06,Research Institute,2023-01-27
+488,"Public Health Surveillance (Middle East, 2017-2023)",Healthcare,6248.05,Public API,2021-08-12
+489,"Cloud Server Performance Logs (Asia, 2015-2023)",Technology,2243.5,Government Open Data,2021-10-10
+490,"Cryptocurrency Transactions (US, 2022-2025)",Finance,2923.45,Kaggle,2020-06-30
+491,"Quarterly Revenue Reports (Middle East, 2016-2025)",Finance,6624.69,Kaggle,2018-12-31
+492,"Software Bug Reports (US, 2018-2024)",Technology,596.85,Kaggle,2021-09-12
+493,"Quarterly Revenue Reports (US, 2015-2023)",Finance,6228.77,Kaggle,2019-05-24
+494,"Mobile App Usage Analytics (Asia, 2016-2025)",Technology,1356.89,Kaggle,2023-03-25
+495,"Mobile App Usage Analytics (Middle East, 2015-2024)",Technology,4984.63,Internal Analytics Team,2021-11-24
+496,"Product Pricing Trends (Asia, 2018-2023)",Retail,7899.22,Internal Analytics Team,2020-12-31
+497,"Clinical Trial Outcomes (US, 2020-2025)",Healthcare,7071.62,Kaggle,2024-03-19
+498,"Public Transit Ridership (Global, 2019-2023)",Transportation,4176.93,Public API,2023-02-05
+499,"Flight Delay Statistics (EU, 2020-2025)",Transportation,6229.4,Government Open Data,2019-11-18
+500,"University Graduation Rates (US, 2019-2025)",Education,4579.65,Government Open Data,2019-05-08

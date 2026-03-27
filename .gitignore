@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+users.txt
+secrets.toml
+Test.py
+datasets.bin
+incidents.bin
+tickets.bin
+users.bin
